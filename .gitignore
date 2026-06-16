@@ -1,0 +1,45 @@
+# .gitignore
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Platform-specific
+.codebuddy-plugin/
+.codebuddy/
+.workbuddy/
+*.created-by-session
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+
+# Node
+node_modules/
+
+# Logs
+*.log
+
+# Temporary files
+*.tmp
+*.temp
+~$*
+
+# Generated outputs (users generate their own)
+*.html
+*.pdf
+!templates/*.html
+
+# Archive
+*.zip
+*.tar.gz
+*.rar
